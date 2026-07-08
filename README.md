@@ -14,8 +14,7 @@ It runs the model **however you like**, with a bias toward fully local/offline:
   runs natively (Metal on Apple Silicon) via `node-llama-cpp`. No server, no key.
 - **Ollama**, **Claude API**, and a **Fake** pipeline-test backend are also available.
 
-This is the full-browser sibling of the Chrome extension in `../extension`; the
-generation pipeline (scan → serialize page → generate → sanitize → insert / full-page
+The generation pipeline (scan → serialize page → generate → sanitize → insert / full-page
 swap → cache) is the same, ported onto Electron's main/renderer/preload/IPC model.
 
 ## Features
