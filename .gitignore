@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build / packaging output
+dist/
+out/
+build/
+*.asar
+
+# Downloaded model files (also live in the app's userData dir, but ignore any local copies)
+models/
+*.gguf
+
+# Logs & caches
+*.log
+.cache/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp

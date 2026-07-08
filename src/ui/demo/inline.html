@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>aihtml — inline demo</title>
+<style>
+  body { margin: 0; font: 16px/1.6 system-ui, sans-serif; color: #1e293b; background: #f8fafc; }
+  header { background: #4f46e5; color: #fff; padding: 20px 28px; }
+  header h1 { margin: 0; font-size: 20px; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px; }
+  .static { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px; margin-bottom: 24px; }
+  #buy { background: #16a34a; color: #fff; border: none; padding: 10px 18px; border-radius: 8px; font-size: 15px; cursor: pointer; }
+  #status { margin-left: 12px; color: #64748b; }
+</style>
+</head>
+<body>
+  <header><h1>Acme Widgets — inline aihtml demo</h1></header>
+  <main>
+    <div class="static">
+      <p>This part is ordinary, static HTML. The button below has <code>id="buy"</code>.</p>
+      <button id="buy">Buy now</button><span id="status"></span>
+    </div>
+
+    <aihtml>
+      Generate a product feature section for "Acme Widget Pro": a heading, a short
+      paragraph, and a responsive 3-column grid of feature cards (icon as an emoji,
+      a bold title, one sentence). Use a clean modern look with rounded corners and
+      soft shadows, indigo (#4f46e5) accents on a white background. Then add a small
+      inline script that wires the existing button with id="buy": on click, set the
+      text of the element with id="status" to "✓ Added to cart".
+    </aihtml>
+  </main>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "aihtml-browser",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A minimal Chromium (Electron) browser that renders the <aihtml> tag: a prompt inside a page that a local LLM turns into HTML/JS on the fly. Models download directly in the browser — no Ollama, no API key.",
+  "type": "module",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "smoke": "electron scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "vitest": "^2.1.8"
+  },
+  "optionalDependencies": {
+    "node-llama-cpp": "^3.6.0"
+  }
+}

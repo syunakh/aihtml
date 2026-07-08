@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>aihtml browser — start</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    font: 16px/1.55 system-ui, -apple-system, sans-serif;
+    color: #e2e8f0;
+    background: radial-gradient(1200px 600px at 50% -10%, #1e293b, #0f172a 60%);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .wrap { max-width: 720px; padding: 48px 28px; text-align: center; }
+  h1 { font-size: 34px; margin: 0 0 6px; }
+  h1 code { color: #818cf8; background: none; }
+  .lede { color: #94a3b8; margin: 0 auto 30px; max-width: 560px; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  a.card {
+    display: block; text-align: left; text-decoration: none;
+    padding: 18px; border: 1px solid #334155; border-radius: 14px;
+    background: #1e293b; color: inherit; transition: border-color .15s, transform .15s;
+  }
+  a.card:hover { border-color: #818cf8; transform: translateY(-2px); }
+  a.card h3 { margin: 0 0 4px; font-size: 15px; color: #c7d2fe; }
+  a.card p { margin: 0; color: #94a3b8; font-size: 13px; }
+  .note {
+    margin-top: 30px; padding: 14px 16px; border-radius: 12px;
+    background: rgba(129,140,248,0.08); border: 1px solid rgba(129,140,248,0.3);
+    color: #cbd5e1; font-size: 13px;
+  }
+  .note b { color: #e2e8f0; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>The <code>&lt;aihtml&gt;</code> browser</h1>
+    <p class="lede">
+      Put a prompt inside an <code>&lt;aihtml&gt;</code> tag on any page. This browser
+      finds it, sends the prompt plus the whole page to a model, and renders the
+      HTML/JS it generates in place — the model can even run entirely on your machine.
+    </p>
+    <div class="cards">
+      <a class="card" href="demo/inline.html">
+        <h3>▸ Inline demo</h3>
+        <p>A normal page with one <code>&lt;aihtml&gt;</code> block the model fills in.</p>
+      </a>
+      <a class="card" href="demo/fullpage.html">
+        <h3>▸ Full-page demo</h3>
+        <p>The whole page is generated from a single prompt.</p>
+      </a>
+    </div>
+    <div class="note">
+      <b>First run:</b> open <b>⚙ Settings</b> → <b>Local model</b> and download one
+      (≈1–2&nbsp;GB, kept on this machine, runs natively — no Ollama, no API key).
+      Then pick it and open a demo. Prefer a server or cloud instead? Ollama and the
+      Claude API are also available under Settings.
+    </div>
+  </div>
+</body>
+</html>
