@@ -103,6 +103,63 @@ Full-page mode is decided purely by DOM position (the tag is the sole element of
 never by what the model returns. Any `http(s)`/`file:` page you browse to that contains an
 `<aihtml>` tag works the same way.
 
+## Examples
+
+Small, copy-pasteable snippets. Save any of them as an `.html` file and open it in the
+browser. The prompt is just plain text inside the tag — escape a literal `<` or `&` as
+`&lt;` / `&amp;`.
+
+**Inline widget** — the tag's output replaces the tag:
+
+```html
+<aihtml>A "Subscribe" card: an email input and a green button, rounded corners,
+soft shadow, centered. Inline all CSS.</aihtml>
+```
+
+**Read data already on the page** — the model gets the *whole* page, so it can use
+surrounding markup:
+
+```html
+<ul id="cart">
+  <li data-price="9">Pen</li>
+  <li data-price="20">Notebook</li>
+</ul>
+<aihtml>Read the items in #cart and render a checkout summary with the total price.</aihtml>
+```
+
+**Wire up an existing element** — generated `<script>` runs against the real DOM:
+
+```html
+<button id="theme">Toggle theme</button>
+<aihtml>Make the button with id="theme" switch the page between light and dark on click.</aihtml>
+```
+
+**Whole page from one prompt** — full-page mode (the tag is the only thing in `<body>`):
+
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <aihtml>A minimal portfolio page for "Ann Lee, product designer": a header with the
+    name, a short about paragraph, a 2-column project grid, and a contact footer.
+    Indigo accents, system fonts, generous spacing. Inline all CSS.</aihtml>
+  </body>
+</html>
+```
+
+**Full page with behavior** — like the bundled `src/ui/demo/fullpage.html`:
+
+```html
+<!DOCTYPE html>
+<html>
+  <body>
+    <aihtml>A landing page for a productivity app "Flowline": sticky header, a hero with
+    "Plan less. Ship more." and two buttons, a 3-column feature grid, and a footer. Add a
+    small script so the first button smooth-scrolls to the footer. Inline all CSS and JS.</aihtml>
+  </body>
+</html>
+```
+
 ## Tabs
 
 - New tab: the **+** button or **⌘T**. Close: the tab's **×**, middle-click, or **⌘W**.
