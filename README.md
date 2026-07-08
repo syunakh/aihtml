@@ -45,7 +45,6 @@ swap → cache) is the same, ported onto Electron's main/renderer/preload/IPC mo
 
 ## Run
 
-    cd chromium-browser
     npm install        # pulls Electron + node-llama-cpp (native, prebuilt for macOS arm64)
     npm start
 
